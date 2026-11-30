@@ -2,3 +2,4 @@ Flask
 Flask-SQLAlchemy
 psycopg
 gunicorn
+firebase-admin
